@@ -1,0 +1,10 @@
+# Logs
+logs/
+*.log
+
+# User Cache
+usercache.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
